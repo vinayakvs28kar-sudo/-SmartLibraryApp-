@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Library Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+      tailwind.config = {
+        theme: {
+          extend: {
+            backdropBlur: {
+              xs: '2px',
+            },
+            boxShadow: {
+              'glow-cyan': '0 0 15px 2px rgba(0, 255, 255, 0.5)',
+              'glow-blue': '0 0 15px 2px rgba(59, 130, 246, 0.5)',
+              'glow-red': '0 0 15px 2px rgba(239, 68, 68, 0.5)',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.5.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-900 text-white">
+    <div id="root" class="min-h-screen bg-gradient-to-br from-gray-900 via-slate-800 to-indigo-900"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

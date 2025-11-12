@@ -1,0 +1,5 @@
+{
+  "name": "Smart Library Management",
+  "description": "A modern, real-time library management application for students and faculty, featuring book management, borrowing/returning, and announcements. Built with React, TypeScript, Firebase, and Tailwind CSS for a sleek glassmorphism UI.",
+  "requestFramePermissions": []
+}
